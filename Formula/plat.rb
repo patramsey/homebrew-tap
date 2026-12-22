@@ -5,21 +5,21 @@
 class Plat < Formula
   desc "Domain, IP, and ASN lookup via WHOIS and RDAP with per-field source provenance"
   homepage "https://github.com/patramsey/plat"
-  version "0.14.2"
+  version "0.14.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/patramsey/plat/releases/download/v0.14.2/plat_darwin_amd64.tar.gz"
-      sha256 "2003910a3d83b3fc2a8f6232d498b55fcf3d1f2f9a8e11359eec8402881af57e"
+      url "https://github.com/patramsey/plat/releases/download/v0.14.3/plat_darwin_amd64.tar.gz"
+      sha256 "fc8ab15847d4cc79e095fe35c53a6998f47d9dfb1a719194c76861060dd94147"
 
       define_method(:install) do
         bin.install "plat"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/patramsey/plat/releases/download/v0.14.2/plat_darwin_arm64.tar.gz"
-      sha256 "cb0a00118e6115b4fad0993ee677b6363335fe236993fab111dad5e5be730178"
+      url "https://github.com/patramsey/plat/releases/download/v0.14.3/plat_darwin_arm64.tar.gz"
+      sha256 "48f09d5c81cc13f85b1d1bf750c49cc7e12e425f585889e5f341483e7a358e52"
 
       define_method(:install) do
         bin.install "plat"
@@ -29,15 +29,15 @@ class Plat < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/patramsey/plat/releases/download/v0.14.2/plat_linux_amd64.tar.gz"
-      sha256 "a23154a9f22d8e8d3a346a46b13246f0f608cbd8ce362cf8d5834012639160ba"
+      url "https://github.com/patramsey/plat/releases/download/v0.14.3/plat_linux_amd64.tar.gz"
+      sha256 "d788a191bc2b7e93eaf74454a3047cc50e4c5fa9a58a01a0ff354ea20bd7f019"
       define_method(:install) do
         bin.install "plat"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/patramsey/plat/releases/download/v0.14.2/plat_linux_arm64.tar.gz"
-      sha256 "90d18834cbf3f04cafe0825cc6a51d14b4c365d5017c409ec735919f99161a1f"
+      url "https://github.com/patramsey/plat/releases/download/v0.14.3/plat_linux_arm64.tar.gz"
+      sha256 "ff2491d3da264eb5516788586011f2765f2f074ac377c7d966af3f82fd4f16e3"
       define_method(:install) do
         bin.install "plat"
       end

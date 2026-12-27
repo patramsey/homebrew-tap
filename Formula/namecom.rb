@@ -5,13 +5,13 @@
 class Namecom < Formula
   desc "CLI for the name.com domain registrar API"
   homepage "https://github.com/patramsey/namecom-cli"
-  version "0.9.1"
+  version "0.9.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/patramsey/namecom-cli/releases/download/v0.9.1/namecom_darwin_amd64.tar.gz"
-      sha256 "e446a7cd644a3d59bb835b8601d2885c656224a439e5393e23a9833a94bd5819"
+      url "https://github.com/patramsey/namecom-cli/releases/download/v0.9.2/namecom_darwin_amd64.tar.gz"
+      sha256 "08492d024f9dd066e24e8c99a3db348f415056835731a26234426a92564c8b94"
 
       define_method(:install) do
         bin.install "namecom"
@@ -19,8 +19,8 @@ class Namecom < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/patramsey/namecom-cli/releases/download/v0.9.1/namecom_darwin_arm64.tar.gz"
-      sha256 "d79bc90bfa3c012806ca79541056117e8ccbd233f6114d8fea8dbd2f1bda8929"
+      url "https://github.com/patramsey/namecom-cli/releases/download/v0.9.2/namecom_darwin_arm64.tar.gz"
+      sha256 "1a18c04f2d254d05072a4dcb4bfc3a28c134b34ed690c5c262ded3329c7bdb65"
 
       define_method(:install) do
         bin.install "namecom"
@@ -31,16 +31,16 @@ class Namecom < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/patramsey/namecom-cli/releases/download/v0.9.1/namecom_linux_amd64.tar.gz"
-      sha256 "c1dad3befe47dd129e2146e488915c27be921e06d4dbdc71826fd6a76685e5d2"
+      url "https://github.com/patramsey/namecom-cli/releases/download/v0.9.2/namecom_linux_amd64.tar.gz"
+      sha256 "1ddbc8a64d74db641103d9feeaf654c98b224d554730b9ed4d63fb3008d23bf9"
       define_method(:install) do
         bin.install "namecom"
         generate_completions_from_executable(bin/"namecom", "completion")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/patramsey/namecom-cli/releases/download/v0.9.1/namecom_linux_arm64.tar.gz"
-      sha256 "9e5fe1bb4b3e78e3cdbc0ada8b8e376a4f1ce68906c15738f9410fca6fafd47e"
+      url "https://github.com/patramsey/namecom-cli/releases/download/v0.9.2/namecom_linux_arm64.tar.gz"
+      sha256 "6b3585ac8a69d1fb97f3b6000616e48f68556ae0551d0b8954308d0fd4c10fe7"
       define_method(:install) do
         bin.install "namecom"
         generate_completions_from_executable(bin/"namecom", "completion")
